@@ -1,62 +1,10 @@
-<h1 align="center">Hi 👋, I'm NavAneEth</h1>
-<h3 align="center">A passionate fullstack & Machine Learning developer from India..</h3>
+## Hi, I'm Alluri Navaneeth 👋
 
+SDET intern at **GoComet** · Final-year CSE (Data Science) at **SR University** · Warangal, India
 
+- 🧪 I write Playwright end-to-end tests and work on CI/CD pipelines
+- 🚀 Founder of [DienstServices](https://dienstservices.com), a CCTV installation booking startup
+- 🌍 Contributing to open source: Apache Fineract, Mifos, OpenELIS, OpenMRS, Jenkins, cBioPortal
+- 💻 Java · Python · C++ · TypeScript · React · SQL · Docker
 
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=navaneeth777&label=Profile%20views&color=0e75b6&style=flat" alt="navaneeth777" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=navaneeth777" alt="navaneeth777" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/allurinavaneeth" target="blank"><img src="https://img.shields.io/twitter/follow/allurinavaneeth?logo=twitter&style=for-the-badge" alt="allurinavaneeth" /></a> </p>
-
-<img align="right" width="380" src="https://i.pinimg.com/originals/f8/41/ac/f841ac2befaedda240c55a06b23b33ec.gif">
-
-- 🔭 I’m currently working on ML Models [Projeccts](https://github.com/NavAneEth777/Machine-Learning-Projects/tree/main/PROJECTS)
-
-- 🌱 I’m currently learning **Machine Learning, Django, React, Flask..etc**
-
-- 🤝 I’m looking for help with Fullstack Projects [Projeccts](https://github.com/NavAneEth777/FULL-STACK-WEB-DEVELOPMENT)
-
-- 👨‍💻 All of my projects are available at [https://navaneeth-alluri-portfolio.vercel.app/](https://navaneeth-alluri-portfolio.vercel.app/)
-
-- 💬 Ask me about **Flask, Frontend, Html, Css, Js**
-
-- 📫 How to reach me **allurinavaneeth30@gmail.com**
-
-- 📄 Know about my experiences [https://navaneeth-alluri-portfolio.vercel.app/](https://navaneeth-alluri-portfolio.vercel.app/)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/allurinavaneeth" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="allurinavaneeth" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/allurinavaneeth30" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="allurinavaneeth30" height="30" width="40" /></a>
-<a href="https://fb.com/alluri_navaneeth" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="alluri_navaneeth" height="30" width="40" /></a>
-<a href="https://instagram.com/alluri_navaneeth" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="alluri_navaneeth" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/allurinavaneeth" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="allurinavaneeth" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/allurinavaneeth30" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="allurinavaneeth30" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=navaneeth777&show_icons=true&locale=en&layout=compact" alt="navaneeth777" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=navaneeth777&show_icons=true&locale=en" alt="navaneeth777" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=navaneeth777&" alt="navaneeth777" /></p>
-
-
-<!--
-**NavAneEth777/NavAneEth777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 [LinkedIn](https://linkedin.com/in/allurinavaneeth30) · [LeetCode](https://leetcode.com/allurinavaneeth30) · [Portfolio](https://navaneeth-alluri-portfolio.vercel.app/) · allurinavaneeth30@gmail.com
